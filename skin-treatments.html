@@ -1,0 +1,806 @@
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Transform Your Skin, Uplift Your Soul at Necessitee</title>
+    <meta name="description" content="Dullness and blemishes weigh heavily. Our skin treatments in Gurugram renew radiance with advanced tech and tender care. Feel vibrant and confident today!">
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <!-- <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.min.css" /> -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+   <section id="header">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <!-- Logo - Left on mobile, centered on desktop -->
+          <a class="navbar-brand order-lg-1" href="./">
+            <img src="assets/img/logo.png" alt="Clinic Logo" class="img-fluid">
+          </a>
+
+          <!-- Desktop Left Menu - Hidden on mobile -->
+          <div class="d-none d-lg-flex order-lg-0">
+            <ul class="navbar-nav flex-row gap-3">
+              <li class="nav-item">
+                <a class="nav-link active" href="./">Home</a>
+              </li>
+              <li class="nav-item appointment">
+                <button class="nav-link btn btn-appointment" type="button" data-bs-toggle="modal"
+                  data-bs-target="#staticBackdrop">
+                  Book Appointment!
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Desktop Right Menu - Hidden on mobile -->
+          <div class="d-none d-lg-flex order-lg-2">
+            <ul class="navbar-nav flex-row gap-3">
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About Us</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Skin</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="skin-concerns.html">Skin Concerns</a></li>
+                  <li><a class="dropdown-item" href="skin-treatments.html">Skin Treatments</a></li>
+                  <li><a class="dropdown-item" href="medifacials.html">Medifacials</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Hair</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="hair-invasive.html">Hair Invasive</a></li>
+                  <li><a class="dropdown-item" href="hair-non-invasive.html">Hair Non-Invasive</a></li>
+                </ul>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Laser</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="laser-hair-reduction.html">Laser Hair Reduction</a></li>
+                  <li><a class="dropdown-item" href="laser-skin-treatment.html">Laser Skin Treatment</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Mobile Menu Button - Right side -->
+          <button class="navbar-toggler order-lg-3 ms-auto" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#mobileMenu" aria-controls="mobileMenu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobile Offcanvas Menu -->
+    <div class="offcanvas offcanvas-end glass-menu" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="mobileMenuLabel">Menu</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav gap-3">
+          <li class="nav-item">
+            <a class="nav-link" href="./">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About Us</a>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Skin</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="skin-concerns.html">Skin Concerns</a></li>
+              <li><a class="dropdown-item" href="skin-treatments.html">Skin Treatments</a></li>
+              <li><a class="dropdown-item" href="medifacials.html">Medifacials</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Hair</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="hair-invasive.html">Hair Invasive</a></li>
+              <li><a class="dropdown-item" href="hair-non-invasive.html">Hair Non Invasive</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Laser</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="laser-hair-reduction.html">Laser Hair Reduction</a></li>
+              <li><a class="dropdown-item" href="laser-skin-treatment.html">Laser Skin Treatment</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link btn btn-appointment w-100" type="button" data-bs-toggle="modal"
+              data-bs-target="#staticBackdrop">
+              Book Appointment Now!
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+    <section class="contac-bg mb">
+        <div class="container">
+            <h1 id="contct">Skin Treatments</h1>
+            <nav aria-label="breadcrumb">
+                <ul class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html" style="color: #fff;">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Skin Treatments</li>
+                </ul>
+            </nav>
+        </div>
+    </section>
+    
+    <div class="container">
+                    <div class="mt-4">
+                        <h2>Our Skin Treatment Philosophy:</h2>
+                        <div class="text-center">
+                            <h4 class="science">Science-Driven, Artfully Delivered</h4>
+                        </div>
+                        <p class="text-center">
+                           At Necessitee Aesthetics, we believe that treatments should yield real skin transformation, not transient changes. Our protocols are founded upon the most recent international advances in aesthetic medicine, beautifully combined with a high-end, tailored experience.
+
+                        </p>
+                        <p>
+                            We integrate cutting-edge technology, active medical quality, and biological principles of healing to rediscover skin health from inside and unveil luminous, resilient beauty that endures.
+
+                        </p>
+                    </div>
+                </div>
+                <div class="bannerw mb">
+                    <img src="assets/img/skin/treatment-1.webp" alt="" class="img-fluid">
+                </div>
+                <div class="container">
+                    <h2>Our Core Principles & Advanced Technologies</h2>
+                    <div class="row">
+                        <div class="col-lg-5 col-md-5 col-12 mx-auto">
+                            <div class="frd">
+                                <div class="one">
+                                    01
+                                </div>
+                                <h6>Regenerative Aesthetics & <br>
+                                    Collagen Biostimulation</h6>
+                                <div class="grn-box">
+                                    <p class="priv"><b>Principle:</b></p>
+                                    <p>Instead of just covering concerns, we trigger your skin's own regenerative
+                                        strength.</p>
+                                </div>
+                                <div class="grn-box">
+                                    <p class="priv"><b>Technologies & Tools:</b></p>
+                                    <div class="mt-3">
+                                        <p><b>Microneedling (Collagen Induction Therapy):</b></p>
+                                        <p> Microneedling, also known as collagen induction therapy, improves scars,
+                                            texture, and elasticity by stimulating fibroblasts to produce new collagen
+                                            and elastin.</p>
+                                    </div>
+                                    <div class="mt-3">
+                                        <p><b>PDRN (Polydeoxyribonucleotide):</b></p>
+                                        <p>Polydeoxyribonucleotide, or PDRN, is a regenerative DNA-based treatment
+                                            derived from salmon DNA that promotes cellular regeneration and is
+                                            frequently utilised in Korean skin care regimens.</p>
+                                    </div>
+                                    <div class="mt-3">
+                                        <p><b>Meso-Glutathione & Peptides:</b></p>
+                                        <p>Address oxidative stress, pigmentation, and enhance luminosity overall.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-md-5 col-12 mx-auto">
+                            <div class="frd">
+                                <div class="one">
+                                    02
+                                </div>
+                                <h6>Hydration & Barrier <br>
+                                    Reinforcement</h6>
+                                <div class="grn-box">
+                                    <p class="priv"><b>Principle:</b></p>
+                                    <p>Hydrated, healthy skin is stronger, radiant, and ages well.</p>
+                                </div>
+                                <div class="grn-box">
+                                    <p class="priv"><b>Technologies & Tools:</b></p>
+                                    <div class="mt-3">
+                                        <p><b>Advance Aqua Machine:</b></p>
+                                        <p>Multi-step cleanse, exfoliate, extract, deep hydrate, and serum infuse,
+                                            giving an instantaneous glow and detox.</p>
+                                    </div>
+                                    <div class="mt-3">
+                                        <p><b>Korean Skin Boosters:</b></p>
+                                        <p>Micro-injections of hyaluronic acid and amino acids to hydrate and fortify
+                                            the skin barrier extensively.</p>
+                                    </div>
+                                    <!-- <div class="mt-3">
+                                        <p><b>Meso-Glutathione & Peptides:</b></p>
+                                        <p>Fights oxidative stress and pigmentation for a healthy glow.</p>
+                                    </div> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-md-5 col-12 mx-auto">
+                            <div class="frd">
+                                <div class="one">
+                                    03
+                                </div>
+                                <h6>Selective Photo - <br>
+                                    Thermal Remodelling</h6>
+                                <div class="grn-box">
+                                    <p class="priv"><b>Principle:</b></p>
+                                    <p>Targeted energy-based treatments induce renewal without damaging adjacent tissue.
+                                    </p>
+                                </div>
+                                <div class="grn-box">
+                                    <p class="priv"><b>Technologies & Tools:</b></p>
+                                    <div class="mt-3">
+                                        <p><b>Pico Laser:</b></p>
+                                        <p>Ultra-short pulse technology to remove pigmentation, melasma, and tattoos
+                                            with the least downtime.</p>
+                                    </div>
+                                    <div class="mt-3">
+                                        <p><b>Nd: YAG Laser:</b></p>
+                                        <p>Multipurpose laser for non-ablative face rejuvenation, vascular spots, and
+                                            deeper pigmentation.</p>
+                                    </div>
+                                    <!-- <div class="mt-3">
+                                        <p><b>Meso-Glutathione & Peptides:</b></p>
+                                        <p>Fights oxidative stress and pigmentation for a healthy glow.</p>
+                                    </div> -->
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 col-md-5 col-12 mx-auto">
+                            <div class="frd">
+                                <div class="one">
+                                    04
+                                </div>
+                                <h6>Non-Invasive Bio - <br>
+                                    Remodelling & Volumization</h6>
+                                <div class="grn-box">
+                                    <p class="priv"><b>Principle:</b></p>
+                                    <p>Using safe, non-invasive methods, facial volume and harmony can be gently
+                                        restored.</p>
+                                </div>
+                                <div class="grn-box">
+                                    <p class="priv"><b>Technologies & Tools:</b></p>
+                                    <div class="mt-3">
+                                        <p><b>Non-invasive HA Fillers:</b></p>
+                                        <p>Gently restore smooth features and lost volume without looking too filled in.
+                                        </p>
+                                    </div>
+                                    <div class="mt-3">
+                                        <p><b>Face Cupping Tools:</b></p>
+                                        <p>Promote microcirculation, improve lymphatic drainage, and define the face
+                                            organically.</p>
+                                    </div>
+                                    <!-- <div class="mt-3">
+                                        <p><b>Meso-Glutathione & Peptides:</b></p>
+                                        <p>Fights oxidative stress and pigmentation for a healthy glow.</p>
+                                    </div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-5">
+                        <div class="row g-0">
+                            <div class="col=lg-4 col-md-5 col-12">
+                                <div class="form c-f">
+                                    <h5 class="text-center gft">
+                                        Time for a Makeover?</h5>
+                                     <form action="mailform.php" method="post">
+                                       <div class="mb-4">
+                <input type="text" class="form-control" placeholder="Name" name="name" required pattern="[A-Za-z\s]{3,50}" title="Please enter a valid name (only letters and spaces)">
+              </div>
+              <div class="mb-4">
+                <input type="text" class="form-control" placeholder="Phone Number" name="phone" pattern="[6-9][0-9]{9}" required>
+              </div>
+              <div class="mb-4">
+                <input type="email" class="form-control" placeholder="Email" name="email" required>
+              </div>
+
+              <div class="mb-4">
+                <select class="form-select form-select-sm" aria-label="Small select example" name="service" required>
+                  <option selected value="">Concern</option>
+                  <option value="Hair">Hair</option>
+                  <option value="Skin">Skin</option>
+                  <option value="Laser">Laser</option>
+                </select>
+              </div>
+              <div class="mb-4">
+                <textarea class="form-control" rows="1" placeholder="Message" name="message" required></textarea>
+              </div>
+                                        <div class="mb-4">
+                                            <div class="">
+                                                <button type="submit" class="view-btn">Step Into
+                                                    Beauty</button>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div class="col=lg-8 col-md-7 col-12">
+                                <div class="srv-img">
+                                    <img src="assets/img/skin/laser.webp" alt="" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="second mt-5">
+                    <!--<div class="green-pata">-->
+                    <!--    <img src="assets/img/greeen-pata.webp" alt="">-->
+                    <!--</div>-->
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-5 col-md-5 col-12 mx-auto">
+                                <div class="frd">
+                                    <div class="one">
+                                        05
+                                    </div>
+                                    <h6>Antioxidant & Anti - <br>
+                                        Inflammatory Therapy</h6>
+                                    <div class="grn-box">
+                                        <p class="priv"><b>Principle:</b></p>
+                                        <p>The goal of antioxidant and anti-inflammatory treatment is to address
+                                            oxidative stress and chronic inflammation, which are the root causes of
+                                            pigmentation and early ageing.</p>
+                                    </div>
+                                    <div class="grn-box">
+                                        <p class="priv"><b>Technologies & Tools:</b></p>
+                                        <div class="mt-3">
+                                            <p><b>Meso-gluta (Glutathione):</b></p>
+                                            <p>A powerful antioxidant for detoxification and brightness.</p>
+                                        </div>
+                                        <div class="mt-3">
+                                            <p><b>Medical-grade Korean actives:</b></p>
+                                            <p>Peptides, growth factors, ceramides, and fermented extracts to calm and
+                                                deeply nourish.</p>
+                                        </div>
+                                        <!-- <div class="mt-3">
+                                            <p><b>Meso-Glutathione & Peptides:</b></p>
+                                            <p>Fights oxidative stress and pigmentation for a healthy glow.</p>
+                                        </div> -->
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-5 col-md-5 col-12 mx-auto">
+                                <div class="frd">
+                                    <div class="one">
+                                        06
+                                    </div>
+                                    <h6>Korean Medifacial <br>
+                                        Science</h6>
+                                    <div class="grn-box">
+                                        <p class="priv"><b>Principle:</b></p>
+                                        <p>Combine high-tech dermatological activities with a pampering touch — uniting
+                                            results with relaxation.</p>
+                                    </div>
+                                    <div class="grn-box">
+                                        <p class="priv"><b>Technologies & Tools:</b></p>
+                                        <div class="mt-3">
+                                            <p><b>Korean Medical-grade Peels:</b></p>
+                                            <p>Increases collagen to smooth out acne scars, texture, and fine lines.
+                                            </p>
+                                        </div>
+                                        <div class="mt-3">
+                                            <p><b>PDRN (Polydeoxyribonucleotide):</b></p>
+                                            <p>Light but intense exfoliation for pigmentation, acne, and irregular tone.
+                                            </p>
+                                        </div>
+                                        <div class="mt-3">
+                                            <p><b>Custom Serums & Ampoules:</b></p>
+                                            <p>Imported Korean products formulated for layering and customised
+                                                infusions.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-5 col-md-5 col-12 mx-auto">
+                                <div class="frd">
+                                    <div class="one">
+                                        07
+                                    </div>
+                                    <h6>Personalised, Data - <br>
+                                        Driven Skin Analysis</h6>
+                                    <div class="grn-box">
+                                        <p class="priv"><b>Principle:</b></p>
+                                        <p>Not a one-size-fits-all; every skin is individually diagnosed and addressed.
+                                        </p>
+                                    </div>
+                                    <div class="grn-box">
+                                        <p class="priv"><b>Technologies & Tools:</b></p>
+                                        <div class="mt-3">
+                                            <p><b>High-end Skin Imaging & Analysis Equipment:</b></p>
+                                            <p>To chart hydration levels, pigmentation depth, vascular patterns, and
+                                                textural issues.</p>
+                                        </div>
+                                        <div class="mt-3">
+                                            <p><b>Dynamic Treatment Plans:</b></p>
+                                            <p>Reconfigured after each session based on skin reaction and client
+                                                objectives.</p>
+                                        </div>
+                                        <!-- <div class="mt-3">
+                                            <p><b>Meso-Glutathione & Peptides:</b></p>
+                                            <p>Fights oxidative stress and pigmentation for a healthy glow.</p>
+                                        </div> -->
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-5 col-md-5 col-12 mx-auto">
+                                <div class="frd">
+                                    <img src="assets/img/skin/skint.webp" alt="" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                  <div class="tran mb">
+                    <div class="container">
+                        <div class="text-center">
+                            <h2>Are You Prepared to Transform Your Skin?</h2>
+                            <p>
+                                Let us guide you to the healthiest, most beautiful form of your skin by scheduling your
+                                appointment right now.
+                            </p>
+                            <div class="">
+                                <button type="submit" class="view-btn" data-bs-toggle="modal"
+                                    data-bs-target="#staticBackdrop">Step Into
+                                    Beauty</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="faq-ser mb">
+
+                    <div class="container">
+                        <h2 class="text-center">Frequently Asked Question</h2>
+
+                        <div class="faq-box">
+                            <div class="accordion" id="accordionExample">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6 col-12">
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header">
+                                                <button class="accordion-button collapsed show" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#collapseone"
+                                                    aria-expanded="false" aria-controls="collapseone">
+                                                    Q1. In what ways does your philosophy set my skin treatments apart?
+
+
+                                                </button>
+                                            </h2>
+
+                                            <div id="collapseone" class="accordion-collapse collapse show"
+                                                data-bs-parent="#accordionExample">
+                                                <div class="accordion-body">
+                                                    We understand that skin issues can be daunting. Our technology-based, artistically applied method renews your skin from the inside out. We combine state-of-the-art equipment, such as Pico Laser and Meso-Glutathione, with customised treatment. When your skin glows with long-term luminosity rather than temporary Band-Aids, you'll feel confident.
+
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header">
+                                                <button class="accordion-button collapsed" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                                                    aria-expanded="false" aria-controls="collapseTwo">
+                                                    Q2. Do procedures like Korean Skin Boosters or microneedling cause pain?
+
+                                                </button>
+                                            </h2>
+                                            <div id="collapseTwo" class="accordion-collapse collapse"
+                                                data-bs-parent="#accordionExample">
+                                                <div class="accordion-body">
+                                                   We understand that discomfort may be a worry for you.  With the newest technology, our Korean skin boosters and microneedling are comfortable and virtually painless. Most patients feel a mild tingling sensation only. Your comfort is always our first concern, and you will leave feeling rejuvenated and confident.
+
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-lg-6 col-md-6 col-12">
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header">
+                                                <button class="accordion-button collapsed" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#collapseThree"
+                                                    aria-expanded="false" aria-controls="collapseThree">
+                                                   Q3. How do you customise my treatment plan?
+
+
+
+                                                </button>
+                                            </h2>
+                                            <div id="collapseThree" class="accordion-collapse collapse"
+                                                data-bs-parent="#accordionExample">
+                                                <div class="accordion-body">
+                                                   Your skin is special, and we appreciate that. We employ advanced skin imaging to review your hydration, pigmentation, and texture. Our specialists design a cutting-edge plan with treatments such as PDRN or Korean Medifacials, specific to your objectives. You'll feel heard and attended to each step of the way.
+
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="accordion-item">
+                                            <h2 class="accordion-header">
+                                                <button class="accordion-button collapsed" type="button"
+                                                    data-bs-toggle="collapse" data-bs-target="#collapsefour"
+                                                    aria-expanded="false" aria-controls="collapsefour">
+                                                    Q4. How long can I anticipate outcomes from treatments such as Pico Laser or Advanced Aqua?
+
+
+
+                                                </button>
+                                            </h2>
+                                            <div id="collapsefour" class="accordion-collapse collapse"
+                                                data-bs-parent="#accordionExample">
+                                                <div class="accordion-body">
+                                                    You should get glowing quickly! Advance Aqua delivers an immediate glow, with 92% of the clients experiencing brighter skin after just one treatment. Pico Laser demonstrates visible enhancements in 1–3 sessions for pigmentation. We create strategies for long-term outcomes so that you feel radiant and empowered.
+
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                 <section class="promise">
+        <div class="container">
+            <h2>Our Promise to You</h2>
+            <p class="text-center">
+                We guarantee not only outward results but inner skin resilience, enhanced function, and ageless radiance
+                — combining cutting-edge medical science with the sensual indulgence of authentic self-care.
+            </p>
+        </div>
+        <div class="had-img">
+            <img src="assets/img/hand-1.webp" alt="" class="img-fluid">
+        </div>
+
+    </section>
+                
+                
+ <section class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-md-4 col-12">
+          <div class="footrd">
+            <h3>About us</h3>
+            <p>
+             Welcome to Necessitee Aesthetics—where confidence meets beauty, and every skin journey finds its radiance.
+             Conveniently located in the heart of Gurugram, our clinic is more than just a skincare destination; it’s a space where your personalised path to healthy, luminous skin begins.
+            </p>
+            <h5 class="reda"><a href="about.html" style="color:#fff;">Read More <img src="assets/img/arrow.png"
+                  alt="arrow"></a></h5>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-12">
+          <div class="footrd">
+            <h3>Our Services</h3>
+            <div class="">
+              <ul>
+                <a href="skin-concerns.html">
+                  <li>Skin Concerns</li>
+                </a>
+                <a href="skin-treatments.html">
+                  <li>Skin Treatments</li>
+                </a>
+                <a href="medifacials.html">
+                  <li>Medifacials</li>
+                </a>
+                 <a href="hair-invasive.html">
+                  <li>Hair Invasive</li>
+                </a>
+                 <a href="hair-non-invasive.html">
+                  <li>Hair Non Invasive</li>
+                </a>
+                 <a href="laser-hair-reduction.html">
+                  <li>Laser Hair Treatment</li>
+                </a>
+                <a href="laser-skin-treatment.html">
+                  <li>Laser Skin Treatment</li>
+                </a>
+              </ul>
+            </div>
+           
+          </div>
+        </div>
+         <div class="col-lg-2 col-md-4 col-12">
+          <div class="footrd">
+               <h3>Quick Links</h3>
+            <ul>
+              <a href="gallery.html">
+                <li>Gallery</li>
+              </a>
+              <a href="contact-us.html">
+                <li>Contact Us</li>
+              </a>
+               <a href="privacy-policy.html">
+                <li>Privacy Policy</li>
+              </a>
+            </ul>
+            <div class="social">
+            <h3>Social Links</h3>
+             <span><a href="https://www.facebook.com/profile.php?id=61578010910806"><img src="assets/img/facebook.png" width="27px" height="27px" alt="facebook"></a></span>
+             <span><a href="https://chat.whatsapp.com/IopZbVDo8Nu6BTiSbrtF4m" target="_blank"><img src="assets/img/whatsapp.png" width="27px" height="27px" alt="linkedin"></a></span> 
+            <!-- <span><a href=""><img src="assets/img/twiitter.png" width="27px" height="27px" alt="youtube"></a></span> -->
+            <span><a href="https://www.instagram.com/necessitee_studio/"><img src="assets/img/instagram.png" width="27px" height="27px" alt="instagram"></a></span>
+          </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-12">
+          <h3>Contact Us</h3>
+          <div class="d-flex mt-3">
+            <img src="assets/img/location1.png" alt="" class="me-2 imhg">
+            <p id="btd">F-138, Spaze Corporate Park, Sector 69,<br>
+              Gurugram - 122006, Haryana.</p>
+          </div>
+          <div class="d-flex mt-2">
+            <img src="assets/img/call-calling1.png" alt="" class="me-2 imhg">
+            <a href="tel:+919667913725" class="rishra">
+              <p id="btd">+91 9667913725</p>
+            </a>
+          </div>
+          <div class="d-flex mt-2">
+            <img src="assets/img/sms-notification1.png" alt="" class="me-2 imhg">
+            <a href="mailto:Info@necessitee.in" class="rishra">
+              <p id="btd">Info@necessitee.in</p>
+            </a>
+          </div>
+          
+        </div>
+      </div>
+      <hr>
+      <p class="copy">
+        ©
+        Copyright @
+        <script>document.write(new Date().getFullYear())</script> • All rights reserved 
+      </p>
+    </div>
+  </section>
+
+  <!-- <div class="go-top active wow animate__animated animate__bounceInDown">
+    <i class="fa fa-arrow-up" onclick="topFunction()" title="Go top"></i>
+  </div> -->
+
+  <aside class="contact-icons">
+    <a href="https://chat.whatsapp.com/IopZbVDo8Nu6BTiSbrtF4m" target="_blank" title="Chat on WhatsApp" class="icon whatsapp">
+      <i class="fab fa-whatsapp fa-lg"></i>
+    </a>
+    <a href="tel:+919667913725" title="Call Us" class="icon phone">
+      <i class="fas fa-phone"></i>
+    </a>
+  </aside>
+
+
+
+  <!-- Sticky Footer -->
+  <div class="sticky-footer-icons">
+    <div class="footer-icons-wrap">
+
+
+      <a href="https://chat.whatsapp.com/IopZbVDo8Nu6BTiSbrtF4m" target="_blank" title="WhatsApp" class="footer-btn">
+        <img src="assets/img/whatsapp1.png" alt="WhatsApp">
+      </a>
+
+      <a href="tel:+919667913725" title="Call" class="footer-btn">
+        <img src="assets/img/call.png" alt="Call">
+      </a>
+
+      <button type="button" title="Book Appointment" class="footer-btn" data-bs-toggle="modal"
+        data-bs-target="#staticBackdrop">
+        <img src="assets/img/direct.png" alt="Message">
+      </button>
+
+    </div>
+  </div>
+
+
+
+
+  <!-- Modal -->
+  <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-xl">
+
+      <div class="modal-content shadow-lg" style="max-width: 1400px;">
+
+        <div class="modal-body p-0 bg-white position-relative"
+          style="background: linear-gradient(0deg,rgba(255, 255, 244, 1) 0%, rgba(110, 54, 5, 0.418) 80%);">
+
+          <!-- Close Button -->
+          <button type="button" class="btn-close custom-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal"
+            aria-label="Close"></button>
+
+          <div class="row g-0">
+
+            <div class="col-lg-6 d-none d-lg-block">
+              <img src="./assets/img/popimg.webp" alt="Banner" class="img-fluid h-100 w-100 object-fit-cover">
+            </div>
+
+            <div class="col-lg-6 col-12 d-flex flex-column">
+
+              <!-- Heading -->
+              <div class="text-center py-3 px-3  mt-3">
+                <h2 class="mt-2 mb-0 fs-4 fw-bold text-dark pop-text">
+                  Your Aesthetic Journey Awaits!
+                </h2>
+              </div>
+
+              <!-- Form Body -->
+              <div class="px-3 px-md-4 py-4 flex-grow-1 d-flex align-items-center position-relative">
+                <form class="w-100 z-1" action="mailform.php" method="post">
+                  <div class="row g-3">
+
+                    <div class="col-12">
+                     <input type="text" class="form-control" placeholder="Name" name="name" required pattern="[A-Za-z\s]{2,50}" title="Please enter a valid name (only letters and spaces)">
+                    </div>
+
+                    <div class="col-12">
+                      <input type="text" class="form-control rounded-3 shadow-sm py-2" placeholder="Phone Number"
+                        pattern="[6-9][0-9]{9}" name="phone" required>
+                    </div>
+
+                    <div class="col-12">
+                      <input type="email" class="form-control rounded-3 shadow-sm py-2" placeholder="Email" name="email" required>
+                    </div>
+
+                    <div class="col-12">
+                      <select class="form-select rounded-3 shadow-sm py-2" name="service" required>
+                        <option selected value="">Concern</option>
+                        <option value="Hair">Hair</option>
+                        <option value="Skin">Skin</option>
+                        <option value="Laser">Laser</option>
+                      </select>
+                    </div>
+
+                    <div class="col-12">
+                      <textarea class="form-control rounded-3 shadow-sm py-2" rows="2" name="message" placeholder="Message"
+                        required></textarea>
+                    </div>
+
+                    <div class="col-12">
+                      <button type="submit" class="view-btn w-100 pop-text">Step Into Beauty</button>
+                    </div>
+
+                  </div>
+                </form>
+              </div>
+            </div>
+
+          </div> <!-- row end -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="assets/js/owl.carousel.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/js/all.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+</body>
+
+</html>
